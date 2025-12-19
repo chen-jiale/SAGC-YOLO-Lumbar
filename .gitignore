@@ -1,0 +1,19 @@
+# Ignore Weights
+*.pt
+*.pth
+*.onnx
+
+# Ignore Dataset (Using relative path)
+datasets/
+!datasets/*.yaml
+
+# Ignore Runs and Logs
+runs/
+wandb/
+
+# System and IDE files
+__pycache__/
+.idea/
+.vscode/
+.DS_Store
+*.pyc
